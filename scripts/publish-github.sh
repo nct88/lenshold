@@ -13,9 +13,19 @@ if ! command -v gh >/dev/null 2>&1; then
 fi
 
 if ! gh auth status >/dev/null 2>&1; then
+  if [[ -d "/home/$(id -un)/.config/gh" ]]; then
+    export GH_CONFIG_DIR="/home/$(id -un)/.config/gh"
+  fi
+fi
+
+if ! gh auth status >/dev/null 2>&1; then
   echo "ERROR: Chưa đăng nhập GitHub CLI. Hãy chạy: gh auth login" >&2
   exit 1
 fi
+
+export GIT_CONFIG_COUNT=1
+export GIT_CONFIG_KEY_0="credential.helper"
+export GIT_CONFIG_VALUE_0="!gh auth git-credential"
 
 GH_USER="$(gh api user --jq .login)"
 FULL_REPO="${GH_USER}/${REPO_NAME}"
