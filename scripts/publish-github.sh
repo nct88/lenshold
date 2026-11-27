@@ -34,8 +34,8 @@ PAGES_BASE="https://${GH_USER}.github.io/${REPO_NAME}"
 echo "==> Tài khoản GitHub: ${GH_USER}"
 echo "==> Kho mục tiêu:     ${FULL_REPO}"
 
-# Sync username/repo in docs if different from default nct89/lenshold
-if [[ "${FULL_REPO}" != "nct89/lenshold" ]]; then
+# Sync username/repo in docs if different from default nct88/lenshold
+if [[ "${FULL_REPO}" != "nct88/lenshold" ]]; then
   python3 - "$GH_USER" "$REPO_NAME" <<'PY'
 import pathlib, sys
 user, repo = sys.argv[1], sys.argv[2]
@@ -43,8 +43,8 @@ for rel in ("docs/index.html", "docs/privacy.html", "docs/CHROME_WEB_STORE.md", 
     p = pathlib.Path(rel)
     if p.exists():
         txt = p.read_text(encoding="utf-8")
-        txt = txt.replace("https://github.com/nct89/lenshold", f"https://github.com/{user}/{repo}")
-        txt = txt.replace("https://nct89.github.io/lenshold", f"https://{user}.github.io/{repo}")
+        txt = txt.replace("https://github.com/nct88/lenshold", f"https://github.com/{user}/{repo}")
+        txt = txt.replace("https://nct88.github.io/lenshold", f"https://{user}.github.io/{repo}")
         p.write_text(txt, encoding="utf-8")
 PY
   if ! git diff --quiet; then

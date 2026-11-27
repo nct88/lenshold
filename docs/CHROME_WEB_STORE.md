@@ -163,10 +163,10 @@ LensHold lets users long-press or select any visual region on the active webpage
   - `[x] I do not use or transfer user data to determine creditworthiness or for lending purposes`
 
 ### Privacy Policy URL & Website URLs (GitHub Pages)
-- **Homepage URL**: `https://nct89.github.io/lenshold/` (`docs/index.html`)
-- **Privacy Policy URL**: `https://nct89.github.io/lenshold/privacy.html` (`docs/privacy.html`)
-- **Support URL**: `https://github.com/nct89/lenshold/issues`
-- *(Nếu bạn đổi tên tài khoản hoặc tên repo GitHub khác `nct89/lenshold`, chạy `bash scripts/publish-github.sh <ten-repo>` để script tự đồng bộ toàn bộ URL trước khi push.)*
+- **Homepage URL**: `https://nct88.github.io/lenshold/` (`docs/index.html`)
+- **Privacy Policy URL**: `https://nct88.github.io/lenshold/privacy.html` (`docs/privacy.html`)
+- **Support URL**: `https://github.com/nct88/lenshold/issues`
+- *(Nếu bạn đổi tên tài khoản hoặc tên repo GitHub khác `nct88/lenshold`, chạy `bash scripts/publish-github.sh <ten-repo>` để script tự đồng bộ toàn bộ URL trước khi push.)*
 
 ---
 
@@ -183,7 +183,7 @@ LensHold lets users long-press or select any visual region on the active webpage
    ```
 3. Đợi ~30–90 giây và kiểm tra trang chính sách hoạt động (HTTP 200):
    ```bash
-   curl -I https://nct89.github.io/lenshold/privacy.html
+   curl -I https://nct88.github.io/lenshold/privacy.html
    ```
 
 ### Bước B — Đăng tải lần đầu (First Publish) lên Chrome Web Store
@@ -193,12 +193,12 @@ LensHold lets users long-press or select any visual region on the active webpage
 4. **Tab Store Listing**:
    - Điền **Title**, **Summary**, **Detailed Description** (copy nguyên văn từ mục **2** phía trên), chọn **Category**: `Productivity`, **Language**: `Vietnamese` (có thể bấm **Add language** thêm `English`).
    - Upload đủ 7 ảnh trong thư mục `store-assets/` theo bảng mục **3**.
-   - Điền **Homepage URL**: `https://nct89.github.io/lenshold/` và **Support URL**: `https://github.com/nct89/lenshold/issues`.
+   - Điền **Homepage URL**: `https://nct88.github.io/lenshold/` và **Support URL**: `https://github.com/nct88/lenshold/issues`.
 5. **Tab Privacy**:
    - Dán **Single Purpose Description**, giải trình từng quyền (`activeTab`, `storage`, `contextMenus`, `scripting`, `<all_urls>`) từ mục **4**.
    - **Remote Code**: chọn `No, I am not using remote code`.
    - **Data Usage**: chỉ tick `Website content` + tick đủ **3 ô Limited Use Certifications**.
-   - **Privacy Policy URL**: dán `https://nct89.github.io/lenshold/privacy.html`.
+   - **Privacy Policy URL**: dán `https://nct88.github.io/lenshold/privacy.html`.
 6. **Tab Distribution**:
    - Chọn **Visibility**: `Public` (hoặc `Unlisted` nếu chỉ muốn gửi link riêng), chọn **Regions**: `All regions`.
 7. Nhấn **Save Draft** → kiểm tra mục **Why can't I submit?** (phải trống) → nhấn **Submit for Review** (thời gian Google duyệt thường 1–3 ngày làm việc).

@@ -60,8 +60,8 @@
    bash scripts/publish-github.sh lenshold
    ```
    Sau khi chạy xong (30–90s), xác minh URL công khai:
-   - Homepage: `https://nct89.github.io/lenshold/`
-   - Privacy Policy: `https://nct89.github.io/lenshold/privacy.html`
+   - Homepage: `https://nct88.github.io/lenshold/`
+   - Privacy Policy: `https://nct88.github.io/lenshold/privacy.html`
 2. **Nộp lên Chrome Web Store Developer Dashboard** (`https://chrome.google.com/webstore/devconsole`):
    - Upload `dist/lenshold-v1.0.0-cws.zip`.
    - Copy toàn bộ nội dung từ `docs/CHROME_WEB_STORE.md` (Store Listing + Privacy Practices + link `privacy.html`).

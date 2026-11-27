@@ -2,8 +2,8 @@
 
 Tiện ích Chrome mang trải nghiệm **đè chuột tìm hình ảnh/video**, **cắt khung / khoanh tròn tự do** và **dịch nhanh trực tiếp trên trang đang xem** lên trình duyệt máy tính — chạy 100% cục bộ, không máy chủ trung gian.
 
-- **Trang giới thiệu (GitHub Pages)**: https://nct89.github.io/lenshold/
-- **Chính sách Quyền riêng tư**: https://nct89.github.io/lenshold/privacy.html
+- **Trang giới thiệu (GitHub Pages)**: https://nct88.github.io/lenshold/
+- **Chính sách Quyền riêng tư**: https://nct88.github.io/lenshold/privacy.html
 - **Hồ sơ & Hướng dẫn Chrome Web Store**: [docs/CHROME_WEB_STORE.md](docs/CHROME_WEB_STORE.md)
 
 ## Tính năng chính
