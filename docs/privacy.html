@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chính sách Quyền riêng tư — LensHold</title>
+  <link rel="icon" type="image/png" href="assets/icon128.png" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --card: #f6f6f6;
+      --border: #e5e5e5;
+      --ink: #111111;
+      --muted: #555555;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #121212;
+        --border: #262626;
+        --ink: #f5f5f5;
+        --muted: #a3a3a3;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 20px 48px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .topnav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      font-size: 13.5px;
+    }
+    .topnav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .topnav a:hover {
+      color: var(--ink);
+      text-decoration: underline;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 32px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: -0.02em; }
+    h2 { margin: 22px 0 8px; font-size: 17px; }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    strong { color: var(--ink); }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+    code {
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 13px;
+    }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="topnav">
+      <a href="./">&larr; Trang chủ LensHold</a>
+      <a href="https://github.com/nct89/lenshold" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+    </nav>
+
+    <section class="card">
+      <h1>Chính sách Quyền riêng tư — LensHold</h1>
+      <div class="meta">Tiện ích Chrome: LensHold — Hold to Search &amp; Translate · Cập nhật: 27/11/2026</div>
+      <p><strong>LensHold</strong> hoạt động hoàn toàn cục bộ trên trình duyệt của bạn, <strong>không có máy chủ trung gian</strong> và <strong>không thu thập dữ liệu cá nhân</strong>. Tiện ích chỉ chụp vùng hiển thị hoặc đọc văn bản cần dịch khi bạn chủ động thao tác (đè chuột, nhấn phím tắt, chọn menu chuột phải hoặc bấm nút trong popup).</p>
+      <h2>1. Dữ liệu lưu cục bộ &amp; tạm thời</h2>
+      <ul>
+        <li><strong>Cài đặt tiện ích (<code>chrome.storage.sync</code>)</strong>: Chỉ lưu cấu hình cá nhân hóa (nút đè chuột, thời gian giữ, công cụ tìm kiếm mặc định, ngôn ngữ dịch, chế độ mở cửa sổ).</li>
+        <li><strong>Ảnh cắt tạm (<code>chrome.storage.session</code>)</strong>: Lưu tạm trong RAM để chuyển ảnh cắt sang trang gửi tìm kiếm và tự động xóa ngay sau khi đọc.</li>
+      </ul>
+      <h2>2. Kết nối trực tiếp tới bên thứ ba (chỉ khi bạn kích hoạt)</h2>
+      <ul>
+        <li><strong>Tìm kiếm / dịch hình ảnh</strong>: Trình duyệt gửi trực tiếp vùng ảnh bạn cắt tới công cụ bạn chọn (Google Lens, Bing Visual Search, Yandex Images, SauceNAO hoặc TinEye).</li>
+        <li><strong>Dịch văn bản trên trang</strong>: Các đoạn văn bản bạn chọn dịch được gửi trực tiếp tới <code>https://translate.googleapis.com</code>.</li>
+      </ul>
+      <h2>3. Cam kết không thu thập</h2>
+      <ul>
+        <li>Không thu thập lịch sử duyệt web, cookie, mật khẩu hay thông tin định danh cá nhân (PII).</li>
+        <li>Không sử dụng mã theo dõi, phân tích, quảng cáo hoặc mã thực thi tải từ xa.</li>
+        <li>Không bán hoặc chia sẻ dữ liệu người dùng dưới bất kỳ hình thức nào.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h1>Privacy Policy — LensHold (English)</h1>
+      <div class="meta">Chrome Extension: LensHold — Hold to Search &amp; Translate · Last updated: November 27, 2026</div>
+      <p><strong>LensHold</strong> runs locally in your browser with <strong>no developer backend server</strong> and <strong>zero personal data collection</strong>. Screen capture, region cropping, and visible text extraction occur strictly on explicit user actions.</p>
+      <h2>1. Local &amp; Ephemeral Storage</h2>
+      <ul>
+        <li><strong>Preferences (<code>chrome.storage.sync</code>)</strong>: Stores only your chosen extension settings.</li>
+        <li><strong>Ephemeral Cropped Image (<code>chrome.storage.session</code>)</strong>: Held briefly in RAM solely to hand off a cropped image to the upload form and deleted immediately upon read.</li>
+      </ul>
+      <h2>2. Direct User-Initiated Third-Party Requests</h2>
+      <ul>
+        <li><strong>Visual Search / Image Translation</strong>: Sent directly from your browser to the search engine you select (Google Lens, Bing Visual Search, Yandex Images, SauceNAO, or TinEye).</li>
+        <li><strong>On-Screen Translation</strong>: Selected visible text snippets are sent directly to <code>https://translate.googleapis.com</code>.</li>
+      </ul>
+      <h2>3. No Collection &amp; Limited Use Compliance</h2>
+      <p>LensHold does not collect browsing history, cookies, credentials, or PII; uses no analytics, ads, or remotely hosted code; and strictly complies with the Chrome Web Store User Data Policy and Limited Use requirements.</p>
+    </section>
+  </main>
+</body>
+</html>

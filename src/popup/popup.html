@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LensHold</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <img src="../../icons/icon48.png" alt="LensHold" class="brand-icon" />
+        <div class="brand-text">
+          <h1>LensHold</h1>
+          <p>Đè chuột tìm ảnh, video & dịch màn hình</p>
+        </div>
+      </div>
+      <label class="switch" title="Bật hoặc tắt tiện ích">
+        <input type="checkbox" id="enabledToggle" />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="quick-actions">
+      <button class="action-btn action-primary" id="launchSearchBtn" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V6a2 2 0 0 1 2-2h3"/><path d="M15 4h3a2 2 0 0 1 2 2v3"/><path d="M20 15v3a2 2 0 0 1-2 2h-3"/><path d="M9 20H6a2 2 0 0 1-2-2v-3"/><circle cx="12" cy="12" r="3"/></svg>
+        <div class="action-copy">
+          <strong>Cắt vùng & Tìm</strong>
+          <span>Alt+Shift+S</span>
+        </div>
+      </button>
+
+      <button class="action-btn action-secondary" id="launchTranslateBtn" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+        <div class="action-copy">
+          <strong>Dịch màn hình</strong>
+          <span>Alt+Shift+T</span>
+        </div>
+      </button>
+    </section>
+
+    <div class="status-banner" id="statusBanner"></div>
+
+    <section class="card">
+      <div class="section-title">Thao tác đè chuột (Long-Press)</div>
+
+      <div class="field">
+        <label for="triggerButton">Nút kích hoạt</label>
+        <select id="triggerButton">
+          <option value="left">Đè chuột trái (Khuyên dùng)</option>
+          <option value="alt-left">Alt + Đè chuột trái</option>
+          <option value="right">Đè chuột phải</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="holdScope">Phạm vi đè chuột</label>
+        <select id="holdScope">
+          <option value="media">Trên ảnh, video, canvas</option>
+          <option value="anywhere">Bất kỳ vùng nào trên trang</option>
+        </select>
+      </div>
+
+      <div class="field field-stack">
+        <div class="field-top">
+          <label for="holdDuration">Thời gian đè giữ</label>
+          <span class="value-pill" id="holdDurationVal">450 ms</span>
+        </div>
+        <input type="range" id="holdDuration" min="250" max="950" step="25" value="450" />
+      </div>
+
+      <div class="field-toggle">
+        <div>
+          <div class="toggle-title">Tự tạm dừng video khi đè</div>
+          <div class="toggle-desc">Giữ nguyên khung hình chính xác để cắt</div>
+        </div>
+        <label class="switch switch-sm">
+          <input type="checkbox" id="autoPauseVideo" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-title">Tìm kiếm & Dịch</div>
+
+      <div class="field">
+        <label for="defaultEngine">Công cụ tìm ảnh</label>
+        <select id="defaultEngine"></select>
+      </div>
+
+      <div class="field">
+        <label for="targetLang">Ngôn ngữ dịch đích</label>
+        <select id="targetLang"></select>
+      </div>
+
+      <div class="field">
+        <label for="openMode">Hiển thị kết quả</label>
+        <select id="openMode">
+          <option value="side_window">Cửa sổ bên (như Google Lens)</option>
+          <option value="new_tab">Tab mới kế bên</option>
+        </select>
+      </div>
+
+      <div class="field-toggle">
+        <div>
+          <div class="toggle-title">Thanh Home nổi dưới trang</div>
+          <div class="toggle-desc">Đè hoặc bấm nhanh như điện thoại</div>
+        </div>
+        <label class="switch switch-sm">
+          <input type="checkbox" id="showHomePill" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="field" id="pillPosRow">
+        <label for="homePillPosition">Vị trí thanh Home</label>
+        <select id="homePillPosition">
+          <option value="bottom-center">Giữa mép dưới (Gesture Bar)</option>
+          <option value="bottom-right">Góc dưới bên phải</option>
+        </select>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Mẹo: Kéo 4 góc để cắt, hoặc chuyển sang <b>Khoanh tròn</b> để vẽ tự do.</span>
+    </footer>
+  </div>
+
+  <script src="../shared/constants.js"></script>
+  <script src="../shared/storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
